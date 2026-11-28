@@ -72,7 +72,8 @@ Pretty Github : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a
 <br>
 <br>
 #1 Fan of Fandom : <br>
-<a href="https://github.com/NariTheMakoSh4rk"> @NariTheMakoSh4rk </a> #1 of Forsaken
+<a href="https://github.com/NariTheMakoSh4rk"> @NariTheMakoSh4rk </a> #1 of Forsaken <br>
+<a href="https://github.com/Symptoms-of-Devotion"> @Symptoms-of-Devotion </a> #1 of Symptoms of Devotion
 <br>
 <br>
 <br>
@@ -110,3 +111,5 @@ Pretty Github : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a
 <a href="https://github.com/luckigraft"> @luckigraft </a>: is ponytowns hummer5718 (the search for the leviathan) & dusekkar (Forsaken) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
 <a href="https://github.com/aphelizaveta"> @aphelizaveta </a>: is ponytowns elizabeta héderváry (Hetalia) & Hungary (countryhumans) ! ݁ ˖Ი𐑼⋆ <br>
+<br>
+<a href="https://github.com/Symptoms-of-Devotion"> @Symptoms-of-Devotion </a>: is ponytowns Dr. Kit (Symptoms of Devotion (PHIGHTING! AU)) & Subspace T. Mine (PHIGHTING!) ! ݁ ˖Ი𐑼⋆ <br>
