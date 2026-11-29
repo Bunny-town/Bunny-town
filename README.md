@@ -59,7 +59,7 @@ If you change your username you can ask to change it in the ATA! please mention 
 </div>
 <br>
 <div align="left">
-Known Ponies (150+ Follows) : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>,
+Known Ponies (150+ Follows) : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>, <a href="https://github.com/denguemon"> @denguemon </a>, <a href="https://github.com/mortisfication"> @mortisfication </a>, 
 <br>
 <br>
 Top AFK : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>,
@@ -71,12 +71,13 @@ Cuddliest Ponies : <a href="https://github.com/viimsey"> @viimsey </a>, <a href=
 Pretty Github : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>,
 <br>
 <br>
-Cutest Ponies : 
+Cutest Ponies : <a href="https://github.com/livingforest"> @livingforest </a>, 
 <br>
 <br>
 #1 Fan of Fandom : <br>
 <a href="https://github.com/NariTheMakoSh4rk"> @NariTheMakoSh4rk </a> #1 of Forsaken <br>
-<a href="https://github.com/Symptoms-of-Devotion"> @Symptoms-of-Devotion </a> #1 of Symptoms of Devotion
+<a href="https://github.com/Symptoms-of-Devotion"> @Symptoms-of-Devotion </a> #1 of Symptoms of Devotion <br>
+<a href="https://github.com/denguemon"> @denguemon </a> #1 of Yakuza Series <br>
 <br>
 <br>
 <br>
@@ -118,3 +119,12 @@ Cutest Ponies :
 <a href="https://github.com/Symptoms-of-Devotion"> @Symptoms-of-Devotion </a>: is ponytowns Dr. Kit (Symptoms of Devotion (PHIGHTING! AU)) & Subspace T. Mine (PHIGHTING!) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
 <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>: is ponytowns itzskeetxd662 (roblox arg) & mrdoombringer (roblox admins/forsaken/all media) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/Cuddling-Encouraged-heavily-Dnc"> @Cuddling-Encouraged-heavily-Dnc </a>: is ponytowns Aubree (Ihasafacelulz) & Hailey (Skatingrease) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/denguemon"> @denguemon </a>: is ponytowns Nishiki (yakuza) & Shin JoongHyun (miin 1975) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/livingforest"> @livingforest </a>: is ponytowns hilda (Hilda) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/mortisfication"> @mortisfication </a>: is ponytowns chris redfield (resident evil) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
