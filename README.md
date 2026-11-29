@@ -79,6 +79,9 @@ Cutest Ponies : <a href="https://github.com/livingforest"> @livingforest </a>,
 <a href="https://github.com/Symptoms-of-Devotion"> @Symptoms-of-Devotion </a> #1 of Symptoms of Devotion <br>
 <a href="https://github.com/denguemon"> @denguemon </a> #1 of Yakuza Series <br>
 <br>
+</b>
+YumeShippers (First come first serve) : <br>
+<br>
 <br>
 <br>
   
