@@ -140,3 +140,5 @@ Cutest Ponies : <a href="https://github.com/livingforest"> @livingforest </a>,
   <br>
 <a href="https://github.com/dr-vanta"> @dr-vanta </a>: is ponytowns dr bandhur vanta (loomian legacy) & rui (duality) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
+<a href="https://github.com/jeverus"> @jeverus </a>: is ponytowns slasher (forsaken) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
