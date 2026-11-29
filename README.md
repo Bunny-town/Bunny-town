@@ -142,3 +142,5 @@ Cutest Ponies : <a href="https://github.com/livingforest"> @livingforest </a>,
   <br>
 <a href="https://github.com/jeverus"> @jeverus </a>: is ponytowns slasher (forsaken) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
+<a href="https://github.com/Aspenolia"> @Aspenolia </a>: is ponytowns AzureWrath/Aspen (forsaken/voidtales) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
