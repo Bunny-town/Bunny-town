@@ -59,13 +59,13 @@ If you change your username you can ask to change it in the ATA! please mention 
 </div>
 <br>
 <div align="left">
-Known Ponies (150+ Follows) : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>, <a href="https://github.com/denguemon"> @denguemon </a>, <a href="https://github.com/mortisfication"> @mortisfication </a>, 
+Known Ponies (150+ Follows) : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>, <a href="https://github.com/denguemon"> @denguemon </a>, <a href="https://github.com/mortisfication"> @mortisfication </a>, <a href="https://github.com/dr-vanta"> @dr-vanta </a>,  
 <br>
 <br>
 Top AFK : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>,
 <br>
 <br>
-Cuddliest Ponies : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>,
+Cuddliest Ponies : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>, <a href="https://github.com/dr-vanta"> @dr-vanta </a>, 
 <br>
 <br>
 Pretty Github : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>,
@@ -127,4 +127,16 @@ Cutest Ponies : <a href="https://github.com/livingforest"> @livingforest </a>,
 <a href="https://github.com/livingforest"> @livingforest </a>: is ponytowns hilda (Hilda) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
 <a href="https://github.com/mortisfication"> @mortisfication </a>: is ponytowns chris redfield (resident evil) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/deanwnchstr"> @deanwnchstr </a>: is ponytowns dean winchester (supernatural) & grian chatten (fontaines dc) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/mirrorgem"> @mirrorgem </a>: is ponytowns lottie matthews (yellowjackets) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/opioiid"> @opioiid </a>: is ponytowns hot pants (jjba sbr) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/itazura-tenshi"> @itazura-tenshi </a>: is ponytowns diego brando (jjba sbr) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/solomonsassistant"> @solomonsassistant </a>: is ponytowns Solomon (ObeyMe) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/dr-vanta"> @dr-vanta </a>: is ponytowns dr bandhur vanta (loomian legacy) & rui (duality) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
