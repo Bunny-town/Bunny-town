@@ -86,7 +86,7 @@ YumeShippers (First come first serve) : <br>
 <a href="https://github.com/HoroNekko"> @HoroNekko </a> is Wanderer & Severian Lowell yumeshipper ! <br>
 <a href="https://github.com/Silvyrrr"> @Silvyrrr </a> is Flins yumeshipper ! <br>
 <a href="https://github.com/FeofanSergeyevich"> @FeofanSergeyevich </a> is Pantolone yumeshipper ! <br>
-<a href="https://github.com/luckigraft"> @luckigraft </a> is serial deisgnation J yumeshipper ! <br>
+<a href="https://github.com/crucifiedfangs"> @crucifiedfangs </a> is serial deisgnation J yumeshipper ! <br>
 <br>
 <br>
 <br>
@@ -121,7 +121,7 @@ YumeShippers (First come first serve) : <br>
   <br>
 <a href="https://github.com/Coinsflips"> @Coinsflips </a>: is ponytowns Chance (Forsaken) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
-<a href="https://github.com/luckigraft"> @luckigraft </a>: is ponytowns hummer5718 (the search for the leviathan) & dusekkar (Forsaken) ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/crucifiedfangs"> @crucifiedfangs </a>: is ponytowns hummer5718 (the search for the leviathan) & dusekkar (Forsaken) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
 <a href="https://github.com/aphelizaveta"> @aphelizaveta </a>: is ponytowns elizabeta héderváry (Hetalia) & Hungary (countryhumans) ! ݁ ˖Ი𐑼⋆ <br>
 <br>
