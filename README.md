@@ -7,7 +7,7 @@
 
 <div align="center">
 
-$$\color{#ab9276}{\text{Updated: 11/30/26}}$$
+$$\color{#ab9276}{\text{Updated: 12/2/26}}$$
 
 <img width="574" height="25" alt="tumblr_49caaaa7ab93ec36130fe911d03ec27c_0c13a915_640" src="https://github.com/user-attachments/assets/ac813961-b804-46ff-88a3-0bd8f627d67f" />
 
@@ -188,5 +188,5 @@ YumeShippers (First come first serve) : <br>
   <br>
 <a href="https://github.com/naturalharmoniaa"> @naturalharmoniaa </a>: is ponytowns N/Natural Harmonia Gropius ! ݁ ˖Ი𐑼⋆ <br>
   <br>
-
-
+<a href="https://github.com/mrfluix"> @mrfluix </a>: is ponytowns (fluixon decayed and decrepit) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
