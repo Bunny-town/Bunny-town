@@ -174,8 +174,6 @@ YumeShippers (First come first serve) : <br>
   <br>
 <a href="https://github.com/iceoIated"> @iceoIated </a>: is ponytowns Ashlyn Banner (school bus graveyard) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
-<a href="https://github.com/NikaMokochi"> @NikaMokochi </a>: is ponytowns Pizza Guy (Pizza Game Beta) ! ݁ ˖Ი𐑼⋆ <br>
-  <br>
 <a href="https://github.com/farronhart"> @farronhart </a>: is ponytowns Evan Townsend (Final Fantasy VII) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
 <a href="https://github.com/T0R4X"> @T0R4X </a>: is ponytowns Medic/Herbert Ludwig (Team Fortress 2) ! ݁ ˖Ი𐑼⋆ <br>
