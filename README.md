@@ -75,18 +75,26 @@ Cutest Ponies : <a href="https://github.com/livingforest"> @livingforest </a>,
 <br>
 <br>
 #1 Fan of Fandom : <br>
-<a href="https://github.com/NariTheMakoSh4rk"> @NariTheMakoSh4rk </a> #1 of Forsaken ! <br>
-<a href="https://github.com/Symptoms-of-Devotion"> @Symptoms-of-Devotion </a> #1 of Symptoms of Devotion ! <br>
-<a href="https://github.com/denguemon"> @denguemon </a> #1 of Yakuza Series ! <br>
-<a href="https://github.com/crazybloxer"> @crazybloxer </a> #1 of flood escape ! <br>
-<a href="https://github.com/T0R4X"> @T0R4X </a> #1 of Team Fortress 2 ! <br>
+<a href="https://github.com/NariTheMakoSh4rk"> @NariTheMakoSh4rk </a> #1 of Forsaken ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/Symptoms-of-Devotion"> @Symptoms-of-Devotion </a> #1 of Symptoms of Devotion ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/denguemon"> @denguemon </a> #1 of Yakuza Series ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/crazybloxer"> @crazybloxer </a> #1 of flood escape ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/T0R4X"> @T0R4X </a> #1 of Team Fortress 2 ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/mrfluix"> @mrfluix </a> #1 of decayed and decrepit ! ݁ ˖Ი𐑼⋆ <br>
+
+
+
 <br>
 <br>
 YumeShippers (First come first serve) : <br>
-<a href="https://github.com/HoroNekko"> @HoroNekko </a> is Wanderer & Severian Lowell yumeshipper ! <br>
-<a href="https://github.com/Silvyrrr"> @Silvyrrr </a> is Flins yumeshipper ! <br>
-<a href="https://github.com/FeofanSergeyevich"> @FeofanSergeyevich </a> is Pantolone yumeshipper ! <br>
-<a href="https://github.com/crucifiedfangs"> @crucifiedfangs </a> is serial deisgnation J yumeshipper ! <br>
+<a href="https://github.com/HoroNekko"> @HoroNekko </a> is Wanderer & Severian Lowell yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/Silvyrrr"> @Silvyrrr </a> is Flins yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/FeofanSergeyevich"> @FeofanSergeyevich </a> is Pantolone yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/crucifiedfangs"> @crucifiedfangs </a> is serial deisgnation J yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/disorderlyfashion"> @disorderlyfashion </a> is Verosika Mayday's yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/naturalharmoniaa"> @naturalharmoniaa </a> is N/Natural Harmonia Gropius's yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
+
+
 <br>
 <br>
 <br>
@@ -172,3 +180,13 @@ YumeShippers (First come first serve) : <br>
   <br>
 <a href="https://github.com/T0R4X"> @T0R4X </a>: is ponytowns Medic/Herbert Ludwig (Team Fortress 2) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
+<a href="https://github.com/disorderlyfashion"> @disorderlyfashion </a>: is ponytowns Squirrelflight (Warrior Cats) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/alastairbid"> @alastairbid </a>: is ponytowns castiel variant Steve (supernatural) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/celestialbid"> @celestialbid </a>: is ponytowns Sam Wesson (Supernatural) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/naturalharmoniaa"> @naturalharmoniaa </a>: is ponytowns N/Natural Harmonia Gropius ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+
+
