@@ -7,7 +7,7 @@
 
 <div align="center">
 
-$$\color{#ab9276}{\text{Updated: 12/2/26}}$$
+$$\color{#ab9276}{\text{Updated: 12/5/26}}$$
 
 <img width="574" height="25" alt="tumblr_49caaaa7ab93ec36130fe911d03ec27c_0c13a915_640" src="https://github.com/user-attachments/assets/ac813961-b804-46ff-88a3-0bd8f627d67f" />
 
@@ -81,6 +81,8 @@ Cutest Ponies : <a href="https://github.com/livingforest"> @livingforest </a>,
 <a href="https://github.com/crazybloxer"> @crazybloxer </a> #1 of flood escape ! ݁ ˖Ი𐑼⋆ <br>
 <a href="https://github.com/T0R4X"> @T0R4X </a> #1 of Team Fortress 2 ! ݁ ˖Ი𐑼⋆ <br>
 <a href="https://github.com/mrfluix"> @mrfluix </a> #1 of decayed and decrepit ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/2099s"> @2099s </a> #1 of Spider-Man: Across The Spider-Verse ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/TheLongLongHoliday"> @TheLongLongHoliday </a> #1 of Star Trek ! ݁ ˖Ი𐑼⋆ <br>
 
 
 
@@ -186,5 +188,23 @@ YumeShippers (First come first serve) : <br>
   <br>
 <a href="https://github.com/naturalharmoniaa"> @naturalharmoniaa </a>: is ponytowns N/Natural Harmonia Gropius ! ݁ ˖Ი𐑼⋆ <br>
   <br>
-<a href="https://github.com/mrfluix"> @mrfluix </a>: is ponytowns (fluixon decayed and decrepit) ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/mrfluix"> @mrfluix </a>: is ponytowns fluixon (decayed and decrepit) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
+<a href="https://github.com/sanguinesilence"> @sanguinesilence </a>: is ponytowns Blot from (Dandy's World) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/casinosdebt"> @casinosdebt </a>: is ponytowns Lance (forsaken) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/angeldearest"> @angeldearest </a>: is ponytowns Castiel Novak (supernatural) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/Heart0fGold"> @Heart0fGold </a>: is ponytowns Karl (Guts & Blackpowder) & Michel Ney (Napoleonic Wars) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/Ham-milton"> @Ham-milton </a>: is ponytowns Scared French Soldier (Guts & Blackpowder) & Jean Lannes (Napoleonic Wars) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/2099s"> @2099s </a>: is ponytowns Miguel O'Hara (Marvel/ATSV) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/HerWordsKill"> @HerWordsKill </a>: is ponytowns Prompto Argentum (FFXIII Versus) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/TheLongLongHoliday"> @TheLongLongHoliday </a>: is ponytowns Lt. Commander Data (Star Trek) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+
+  
