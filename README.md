@@ -112,7 +112,7 @@ YumeShippers (First come first serve) : <br>
 
 <br>
 <div align="left">
-<a href="https://github.com/NariTheMakoSh4rk"> @NariTheMakoSh4rk </a>: is Bunnytown's Spade (forsaken) ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/NariTheMakoSh4rk"> @NariTheMakoSh4rk </a>: is Bunnytown's Spade & Contractee (forsaken) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
 <a href="https://github.com/viimsey"> @viimsey </a>: is Bunnytown's ashswag (lifesteal smp) & mint choco cookie (cookie run) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
