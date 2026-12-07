@@ -7,7 +7,7 @@
 
 <div align="center">
 
-$$\color{#ab9276}{\text{Updated: 12/5/26}}$$
+$$\color{#ab9276}{\text{Updated: 12/7/26}}$$
 
 <img width="574" height="25" alt="tumblr_49caaaa7ab93ec36130fe911d03ec27c_0c13a915_640" src="https://github.com/user-attachments/assets/ac813961-b804-46ff-88a3-0bd8f627d67f" />
 
@@ -62,7 +62,7 @@ If you change your username you can ask to change it in the ATA! please mention 
 Known Ponies (150+ Follows) : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>, <a href="https://github.com/denguemon"> @denguemon </a>, <a href="https://github.com/mortisfication"> @mortisfication </a>, <a href="https://github.com/dr-vanta"> @dr-vanta </a>, <a href="https://github.com/Chemicalshot"> @Chemicalshot </a>, <a href="https://github.com/Iiquidsmooth"> @Iiquidsmooth </a>, 
 <br>
 <br>
-Top AFK : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>,
+Top AFK : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>, <a href="https://github.com/sweetdovey"> @sweetdovey </a>, 
 <br>
 <br>
 Cuddliest Ponies : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>, <a href="https://github.com/dr-vanta"> @dr-vanta </a>, 
@@ -95,6 +95,7 @@ YumeShippers (First come first serve) : <br>
 <a href="https://github.com/crucifiedfangs"> @crucifiedfangs </a> is serial deisgnation J yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
 <a href="https://github.com/disorderlyfashion"> @disorderlyfashion </a> is Verosika Mayday's yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
 <a href="https://github.com/naturalharmoniaa"> @naturalharmoniaa </a> is N/Natural Harmonia Gropius's yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/antoneIIi"> @antoneIIi </a> is Luka Modrić's yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
 
 
 <br>
@@ -206,5 +207,11 @@ YumeShippers (First come first serve) : <br>
   <br>
 <a href="https://github.com/TheLongLongHoliday"> @TheLongLongHoliday </a>: is ponytowns Lt. Commander Data (Star Trek) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
-
-  
+<a href="https://github.com/sweetdovey"> @sweetdovey </a>: is ponytowns One (BFDI) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/antoneIIi"> @antoneIIi </a>: is ponytowns Kimi Antonelli & Lando Norris (F1) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/bannysuperman"> @bannysuperman </a>: is ponytowns Superman (DC) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/lovingl3tters"> @lovingl3tters </a>: is ponytowns Caporegime (Forsaken) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
