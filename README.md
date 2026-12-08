@@ -207,11 +207,11 @@ YumeShippers (First come first serve) : <br>
   <br>
 <a href="https://github.com/TheLongLongHoliday"> @TheLongLongHoliday </a>: is Bunnytown's Lt. Commander Data (Star Trek) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
-<a href="https://github.com/sweetdovey"> @sweetdovey </a>: is ponytowns One (BFDI) ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/sweetdovey"> @sweetdovey </a>: is Bunnytown's One (BFDI) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
-<a href="https://github.com/antoneIIi"> @antoneIIi </a>: is ponytowns Kimi Antonelli & Lando Norris (F1) ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/antoneIIi"> @antoneIIi </a>: is Bunnytown's Kimi Antonelli & Lando Norris (F1) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
-<a href="https://github.com/bannysuperman"> @bannysuperman </a>: is ponytowns Superman (DC) ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/bannysuperman"> @bannysuperman </a>: is Bunnytown's Superman (DC) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
-<a href="https://github.com/lovingl3tters"> @lovingl3tters </a>: is ponytowns Caporegime (Forsaken) ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/lovingl3tters"> @lovingl3tters </a>: is Bunnytown's Caporegime (Forsaken) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
