@@ -62,7 +62,7 @@ If you change your username you can ask to change it in the ATA! please mention 
 Known Ponies (150+ Follows) : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>, <a href="https://github.com/denguemon"> @denguemon </a>, <a href="https://github.com/mortisfication"> @mortisfication </a>, <a href="https://github.com/dr-vanta"> @dr-vanta </a>, <a href="https://github.com/Chemicalshot"> @Chemicalshot </a>, <a href="https://github.com/Iiquidsmooth"> @Iiquidsmooth </a>, 
 <br>
 <br>
-Top AFK : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>, <a href="https://github.com/sweetdovey"> @sweetdovey </a>, 
+Top AFK : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>, <a href="https://github.com/sweetdovey"> @sweetdovey </a>, <a href="https://github.com/AdiosT0reador"> @AdiosT0reador </a>, 
 <br>
 <br>
 Cuddliest Ponies : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>, <a href="https://github.com/dr-vanta"> @dr-vanta </a>, 
@@ -83,6 +83,8 @@ Cutest Ponies : <a href="https://github.com/livingforest"> @livingforest </a>,
 <a href="https://github.com/mrfluix"> @mrfluix </a> #1 of decayed and decrepit ! ݁ ˖Ი𐑼⋆ <br>
 <a href="https://github.com/2099s"> @2099s </a> #1 of Spider-Man: Across The Spider-Verse ! ݁ ˖Ი𐑼⋆ <br>
 <a href="https://github.com/TheLongLongHoliday"> @TheLongLongHoliday </a> #1 of Star Trek ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://kiwibarrett.straw.page"> @kiwibarrett </a> #1 of the disastrous life of saiki kusuo ! ݁ ˖Ი𐑼⋆ <br>
+
 
 
 
@@ -96,6 +98,7 @@ YumeShippers (First come first serve) : <br>
 <a href="https://github.com/disorderlyfashion"> @disorderlyfashion </a> is Verosika Mayday's yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
 <a href="https://github.com/naturalharmoniaa"> @naturalharmoniaa </a> is N/Natural Harmonia Gropius's yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
 <a href="https://github.com/antoneIIi"> @antoneIIi </a> is Luka Modrić's yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://kiwibarrett.straw.page"> @kiwibarrett </a> is dot barrett (mashle)'s yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
 
 
 <br>
@@ -214,4 +217,12 @@ YumeShippers (First come first serve) : <br>
 <a href="https://github.com/bannysuperman"> @bannysuperman </a>: is Bunnytown's Superman (DC) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
 <a href="https://github.com/lovingl3tters"> @lovingl3tters </a>: is Bunnytown's Caporegime (Forsaken) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/AdiosT0reador"> @AdiosT0reador </a>: is Bunnytown's Bobette (Dandys world) & Paintbrush (inanimate Insanity) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/pupvalite"> @pupvalite </a>: is Bunnytown's Astro novalite (Dandy's World) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/panacealove"> @pupvalite </a>: is Bunnytown's ParrotX2 (UU/MCYT) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/Trickzterrr"> @Trickzterrr </a>: is Bunnytown's Ultron (Marvel) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
