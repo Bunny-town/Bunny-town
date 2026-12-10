@@ -222,7 +222,7 @@ YumeShippers (First come first serve) : <br>
   <br>
 <a href="https://github.com/pupvalite"> @pupvalite </a>: is Bunnytown's Astro novalite (Dandy's World) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
-<a href="https://github.com/panacealove"> @pupvalite </a>: is Bunnytown's ParrotX2 (UU/MCYT) ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/panacealove"> @panacealove </a>: is Bunnytown's ParrotX2 (UU/MCYT) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
 <a href="https://github.com/Trickzterrr"> @Trickzterrr </a>: is Bunnytown's Ultron (Marvel) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
