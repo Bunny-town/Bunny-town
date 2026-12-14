@@ -7,7 +7,7 @@
 
 <div align="center">
 
-$$\color{#ab9276}{\text{Updated: 12/10/26}}$$
+$$\color{#ab9276}{\text{Updated: 12/13/26}}$$
 
 <img width="574" height="25" alt="tumblr_49caaaa7ab93ec36130fe911d03ec27c_0c13a915_640" src="https://github.com/user-attachments/assets/ac813961-b804-46ff-88a3-0bd8f627d67f" />
 
@@ -59,7 +59,7 @@ If you change your username you can ask to change it in the ATA! please mention 
 </div>
 <br>
 <div align="left">
-Known Ponies (150+ Follows) : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>, <a href="https://github.com/denguemon"> @denguemon </a>, <a href="https://github.com/mortisfication"> @mortisfication </a>, <a href="https://github.com/dr-vanta"> @dr-vanta </a>, <a href="https://github.com/Chemicalshot"> @Chemicalshot </a>, <a href="https://github.com/Iiquidsmooth"> @Iiquidsmooth </a>, 
+Known Ponies (150+ Follows) : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>, <a href="https://github.com/denguemon"> @denguemon </a>, <a href="https://github.com/mortisfication"> @mortisfication </a>, <a href="https://github.com/dr-vanta"> @dr-vanta </a>, <a href="https://github.com/Chemicalshot"> @Chemicalshot </a>, <a href="https://github.com/Iiquidsmooth"> @Iiquidsmooth </a>, <a href="https://github.com/N0VALIT3"> @N0VALIT3 </a>, 
 <br>
 <br>
 Top AFK : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>, <a href="https://github.com/sweetdovey"> @sweetdovey </a>, <a href="https://github.com/AdiosT0reador"> @AdiosT0reador </a>, 
@@ -68,23 +68,25 @@ Top AFK : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>, <a 
 Cuddliest Ponies : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>, <a href="https://github.com/dr-vanta"> @dr-vanta </a>, 
 <br>
 <br>
-Pretty Github : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>,
+Pretty Github : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>, <a href="https://github.com/ChanceInMyBed"> @ChanceInMyBed </a>, 
 <br>
 <br>
 Cutest Ponies : <a href="https://github.com/livingforest"> @livingforest </a>, 
 <br>
 <br>
-#1 Fan of Fandom : <br>
-<a href="https://github.com/NariTheMakoSh4rk"> @NariTheMakoSh4rk </a> #1 of Forsaken ! ݁ ˖Ი𐑼⋆ <br>
-<a href="https://github.com/Symptoms-of-Devotion"> @Symptoms-of-Devotion </a> #1 of Symptoms of Devotion ! ݁ ˖Ი𐑼⋆ <br>
-<a href="https://github.com/denguemon"> @denguemon </a> #1 of Yakuza Series ! ݁ ˖Ი𐑼⋆ <br>
-<a href="https://github.com/crazybloxer"> @crazybloxer </a> #1 of flood escape ! ݁ ˖Ი𐑼⋆ <br>
-<a href="https://github.com/T0R4X"> @T0R4X </a> #1 of Team Fortress 2 ! ݁ ˖Ი𐑼⋆ <br>
-<a href="https://github.com/mrfluix"> @mrfluix </a> #1 of decayed and decrepit ! ݁ ˖Ი𐑼⋆ <br>
-<a href="https://github.com/2099s"> @2099s </a> #1 of Spider-Man: Across The Spider-Verse ! ݁ ˖Ი𐑼⋆ <br>
-<a href="https://github.com/TheLongLongHoliday"> @TheLongLongHoliday </a> #1 of Star Trek ! ݁ ˖Ი𐑼⋆ <br>
-<a href="https://kiwibarrett.straw.page"> @kiwibarrett </a> #1 of the disastrous life of saiki kusuo ! ݁ ˖Ი𐑼⋆ <br>
-
+Fan of Fandom : <br>
+<a href="https://github.com/NariTheMakoSh4rk"> @NariTheMakoSh4rk </a> of Forsaken ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/Symptoms-of-Devotion"> @Symptoms-of-Devotion </a> of Symptoms of Devotion ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/denguemon"> @denguemon </a> of Yakuza Series ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/crazybloxer"> @crazybloxer </a> of flood escape ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/T0R4X"> @T0R4X </a> #1 Team Fortress 2 ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/mrfluix"> @mrfluix </a> of decayed and decrepit ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/2099s"> @2099s </a> of Spider-Man: Across The Spider-Verse ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/TheLongLongHoliday"> @TheLongLongHoliday </a> of Star Trek ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://kiwibarrett.straw.page"> @kiwibarrett </a> of the disastrous life of saiki kusuo ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/MxPuzzles"> @MxPuzzles </a> of the Calling All Villains ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/UnluckiestGamble"> @UnluckiestGamble </a> of the May Madness 2012 ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/ChanceInMyBed"> @ChanceInMyBed </a> of the May Madness 2012 ! ݁ ˖Ი𐑼⋆ <br>
 
 
 
@@ -226,3 +228,29 @@ YumeShippers (First come first serve) : <br>
   <br>
 <a href="https://github.com/Trickzterrr"> @Trickzterrr </a>: is Bunnytown's Ultron (Marvel) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
+<a href="https://github.com/sa9arata"> @sa9arata </a>: is Bunnytown's saparata (mcyt) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/coldifiedmc"> @coldifiedmc </a>: is Bunnytown's coldified (mcyt) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/softtoyshark"> @softtoyshark </a>: is Bunnytown's Harvey Dent/Two Face (DC) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/ERIC-T-CARTMAN"> @ERIC-T-CARTMAN </a>: is Bunnytown's Eric Cartman (South Park) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/CraigTvcker"> @CraigTvcker </a>: is Bunnytown's Craig Tucker (South Park) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/N0VALIT3"> @N0VALIT3 </a>: is Bunnytown's Medkit (phighting) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/NocturnalWhisper"> @NocturnalWhisper </a>: is Bunnytown's Skid's Dad (Spooky Month) & Uzuki (Under Night In-Birth II) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/MissingTextuer"> @MissingTextuer </a>: is Bunnytown's Fangsworth & Null (Regretevator) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/MxPuzzles"> @MxPuzzles </a>: is Bunnytown's Mr. Puzzles & Mr. Wpnz (Calling All Villains/SMG4) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/UnluckiestGamble"> @UnluckiestGamble </a>: is Bunnytown's Caleb244 (may madness 2012) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/siIenthiII"> @siIenthiII </a>: is Bunnytown's Mallorina (Roblox myth) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+
+
+
+<!-- <a href="https://github.com/Name"> @Name </a>: is Bunnytown's Name ! ݁ ˖Ი𐑼⋆ <br> -->
