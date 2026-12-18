@@ -59,7 +59,7 @@ If you change your username you can ask to change it in the ATA! please mention 
 </div>
 <br>
 <div align="left">
-Known Ponies (150+ Follows) : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>, <a href="https://github.com/denguemon"> @denguemon </a>, <a href="https://github.com/mortisfication"> @mortisfication </a>, <a href="https://github.com/dr-vanta"> @dr-vanta </a>, <a href="https://github.com/Chemicalshot"> @Chemicalshot </a>, <a href="https://github.com/Iiquidsmooth"> @Iiquidsmooth </a>, <a href="https://github.com/N0VALIT3"> @N0VALIT3 </a>, 
+Known Ponies (150+ Follows) : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>, <a href="https://github.com/denguemon"> @denguemon </a>, <a href="https://github.com/mortisfication"> @mortisfication </a>, <a href="https://github.com/dr-vanta"> @dr-vanta </a>, <a href="https://github.com/Chemicalshot"> @Chemicalshot </a>, <a href="https://github.com/Iiquidsmooth"> @Iiquidsmooth </a>, <a href="https://github.com/N0VALIT3"> @N0VALIT3 </a>, <a href="https://github.com/witherduo"> @witherduo </a>, <a href="https://github.com/Travvissrapidd"> @Travvissrapidd </a>, 
 <br>
 <br>
 Top AFK : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>, <a href="https://github.com/sweetdovey"> @sweetdovey </a>, <a href="https://github.com/AdiosT0reador"> @AdiosT0reador </a>, 
@@ -68,7 +68,7 @@ Top AFK : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>, <a 
 Cuddliest Ponies : <a href="https://github.com/viimsey"> @viimsey </a>, <a href="https://github.com/star-employee"> @star-employee </a>, <a href="https://github.com/DYNAMIC-OPERATIVE-MOTHERBOARD"> @DYNAMIC-OPERATIVE-MOTHERBOARD </a>, <a href="https://github.com/dr-vanta"> @dr-vanta </a>, 
 <br>
 <br>
-Pretty Github : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>, <a href="https://github.com/ChanceInMyBed"> @ChanceInMyBed </a>, 
+Pretty Github : <a href="https://github.com/pastellcloudyy"> @pastellcloudyy </a>, <a href="https://github.com/ChanceInMyBed"> @ChanceInMyBed </a>, <a href="https://github.com/vladzej"> @vladzej </a>, 
 <br>
 <br>
 Cutest Ponies : <a href="https://github.com/livingforest"> @livingforest </a>, 
@@ -100,7 +100,13 @@ YumeShippers (First come first serve) : <br>
 <a href="https://github.com/disorderlyfashion"> @disorderlyfashion </a> is Verosika Mayday's yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
 <a href="https://github.com/naturalharmoniaa"> @naturalharmoniaa </a> is N/Natural Harmonia Gropius's yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
 <a href="https://github.com/antoneIIi"> @antoneIIi </a> is Luka Modrić's yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
-<a href="https://kiwibarrett.straw.page"> @kiwibarrett </a> is dot barrett (mashle)'s yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://kiwibarrett.straw.page"> @kiwibarrett </a> is dot barrett's yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/Xingqiukisser"> @Xingqiukisser </a> is chongyun's yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/R0DRICK-HEFFLEY"> @R0DRICK-HEFFLEY </a> is rodrick heffley's yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
+<a href="https://github.com/LAWRlE"> @LAWRlE </a> is lawrie's yumeshipper ! ݁ ˖Ი𐑼⋆ <br>
+
+
+
 
 
 <br>
@@ -249,6 +255,20 @@ YumeShippers (First come first serve) : <br>
 <a href="https://github.com/UnluckiestGamble"> @UnluckiestGamble </a>: is Bunnytown's Caleb244 (may madness 2012) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
 <a href="https://github.com/siIenthiII"> @siIenthiII </a>: is Bunnytown's Mallorina (Roblox myth) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/Xingqiukisser"> @Xingqiukisser </a>: is Bunnytown's xingqiu ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/R0DRICK-HEFFLEY"> @R0DRICK-HEFFLEY </a>: is Bunnytown's Max verstappen & oscar piastri (f1) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/vladzej"> @vladzej </a>: is Bunnytown's Makarov (CoD) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/kooiliosps"> @kooiliosps </a>: is Bunnytown's George Harrison (The Beatles) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/Travvissrapidd"> @Travvissrapidd </a>: is Bunnytown's mick/sniper (tf2) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/witherduo"> @witherduo </a>: is Bunnytown's ImpulseSV (MCYT) ! ݁ ˖Ი𐑼⋆ <br>
+  <br>
+<a href="https://github.com/LAWRlE"> @LAWRlE </a>: is Bunnytown's lawrie (brawl stars) ! ݁ ˖Ი𐑼⋆ <br>
   <br>
 
 
